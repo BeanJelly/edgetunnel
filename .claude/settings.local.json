@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xxd)",
+      "Bash(python3:*)",
+      "mcp__plugin_ecc_sequential-thinking__sequentialthinking"
+    ]
+  }
+}
